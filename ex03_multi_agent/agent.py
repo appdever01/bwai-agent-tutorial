@@ -76,7 +76,7 @@ def suggest_activities(city: str) -> dict:
 
 flight_agent = Agent(
     name="flight_agent",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash-lite",
     description="Finds and compares flights between two cities.",
     instruction=(
         "You are a flight search specialist. Use `search_flights` to find options. "
@@ -87,7 +87,7 @@ flight_agent = Agent(
 
 hotel_agent = Agent(
     name="hotel_agent",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash-lite",
     description="Finds hotels in a given city for a given number of nights.",
     instruction=(
         "You are a hotel search specialist. Use `search_hotels`. "
@@ -98,7 +98,7 @@ hotel_agent = Agent(
 
 activities_agent = Agent(
     name="activities_agent",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash-lite",
     description="Suggests museums, food experiences, and outdoor activities in a city.",
     instruction=(
         "You are a local-experiences guide. Use `suggest_activities` and craft a "
@@ -109,7 +109,7 @@ activities_agent = Agent(
 
 root_agent = Agent(
     name="trip_planner",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash-lite",
     description="A trip-planning orchestrator that delegates to flight, hotel, and activities specialists.",
     instruction=(
         "You are a trip planner. The user will describe a trip (cities, dates, interests). "

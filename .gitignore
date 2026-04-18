@@ -3,7 +3,9 @@ __pycache__/
 .Python
 .venv/
 venv/
+**/.env
 .env
+agent
 *.egg-info/
 .eggs/
 dist/

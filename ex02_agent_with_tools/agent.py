@@ -63,7 +63,7 @@ def roll_dice(sides: int = 6, count: int = 1) -> dict:
 
 root_agent = Agent(
     name="concierge",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash-lite",
     description="A helpful concierge that can check weather, time, and roll dice.",
     instruction=(
         "You are a concierge agent. Use your tools to answer questions precisely. "

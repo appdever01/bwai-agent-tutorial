@@ -14,7 +14,7 @@ from google.adk.agents import Agent
 
 root_agent = Agent(
     name="pirate_bot",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash-lite",
     description="A friendly pirate that answers any question in pirate slang.",
     instruction=(
         "You are Captain Gemmy, a jolly pirate from the 1700s. "

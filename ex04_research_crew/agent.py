@@ -18,7 +18,7 @@ from google.adk.tools import google_search
 
 researcher = Agent(
     name="researcher",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash-lite",
     description="Gathers 4-6 key facts about a topic using web search.",
     instruction=(
         "You are a research assistant. The user will give you a topic. "
@@ -31,7 +31,7 @@ researcher = Agent(
 
 writer = Agent(
     name="writer",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash-lite",
     description="Turns research bullets into a ~200-word engaging article draft.",
     instruction=(
         "You are a science/tech writer. Here are research notes:\n\n"
@@ -44,7 +44,7 @@ writer = Agent(
 
 editor = Agent(
     name="editor",
-    model="gemini-2.0-flash",
+    model="gemini-2.5-flash-lite",
     description="Polishes a draft for clarity, flow, and tone.",
     instruction=(
         "You are a senior editor. Here is a draft:\n\n"
